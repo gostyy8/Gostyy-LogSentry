@@ -1,0 +1,1056 @@
+{
+    "scan_info": {
+        "timestamp": "2026-08-08_17-11-36",
+        "os": "Windows",
+        "os_release": "11"
+    },
+    "running_processes": [
+        {
+            "pid": 0,
+            "name": "System Idle Process",
+            "username": "NT AUTHORITY\\SYSTEM"
+        },
+        {
+            "pid": 4,
+            "name": "System",
+            "username": "NT AUTHORITY\\SYSTEM"
+        },
+        {
+            "pid": 8,
+            "name": "svchost.exe",
+            "username": null
+        },
+        {
+            "pid": 124,
+            "name": "Registry",
+            "username": null
+        },
+        {
+            "pid": 464,
+            "name": "smss.exe",
+            "username": null
+        },
+        {
+            "pid": 636,
+            "name": "svchost.exe",
+            "username": null
+        },
+        {
+            "pid": 668,
+            "name": "svchost.exe",
+            "username": null
+        },
+        {
+            "pid": 696,
+            "name": "fontdrvhost.exe",
+            "username": null
+        },
+        {
+            "pid": 708,
+            "name": "csrss.exe",
+            "username": null
+        },
+        {
+            "pid": 792,
+            "name": "wininit.exe",
+            "username": null
+        },
+        {
+            "pid": 800,
+            "name": "csrss.exe",
+            "username": null
+        },
+        {
+            "pid": 848,
+            "name": "fontdrvhost.exe",
+            "username": null
+        },
+        {
+            "pid": 896,
+            "name": "winlogon.exe",
+            "username": null
+        },
+        {
+            "pid": 924,
+            "name": "services.exe",
+            "username": null
+        },
+        {
+            "pid": 936,
+            "name": "Code.exe",
+            "username": "DESKTOP-31G2SEE\\B-K-H"
+        },
+        {
+            "pid": 952,
+            "name": "lsass.exe",
+            "username": null
+        },
+        {
+            "pid": 960,
+            "name": "msedgewebview2.exe",
+            "username": "DESKTOP-31G2SEE\\B-K-H"
+        },
+        {
+            "pid": 1068,
+            "name": "svchost.exe",
+            "username": null
+        },
+        {
+            "pid": 1120,
+            "name": "svchost.exe",
+            "username": null
+        },
+        {
+            "pid": 1164,
+            "name": "svchost.exe",
+            "username": null
+        },
+        {
+            "pid": 1192,
+            "name": "dwm.exe",
+            "username": null
+        },
+        {
+            "pid": 1328,
+            "name": "svchost.exe",
+            "username": null
+        },
+        {
+            "pid": 1348,
+            "name": "svchost.exe",
+            "username": null
+        },
+        {
+            "pid": 1376,
+            "name": "msedge.exe",
+            "username": "DESKTOP-31G2SEE\\B-K-H"
+        },
+        {
+            "pid": 1384,
+            "name": "powershell.exe",
+            "username": "DESKTOP-31G2SEE\\B-K-H"
+        },
+        {
+            "pid": 1404,
+            "name": "svchost.exe",
+            "username": null
+        },
+        {
+            "pid": 1420,
+            "name": "svchost.exe",
+            "username": null
+        },
+        {
+            "pid": 1432,
+            "name": "svchost.exe",
+            "username": null
+        },
+        {
+            "pid": 1452,
+            "name": "svchost.exe",
+            "username": null
+        },
+        {
+            "pid": 1468,
+            "name": "svchost.exe",
+            "username": null
+        },
+        {
+            "pid": 1516,
+            "name": "svchost.exe",
+            "username": null
+        },
+        {
+            "pid": 1584,
+            "name": "svchost.exe",
+            "username": null
+        },
+        {
+            "pid": 1604,
+            "name": "svchost.exe",
+            "username": null
+        },
+        {
+            "pid": 1632,
+            "name": "svchost.exe",
+            "username": null
+        },
+        {
+            "pid": 1688,
+            "name": "svchost.exe",
+            "username": null
+        },
+        {
+            "pid": 1708,
+            "name": "svchost.exe",
+            "username": null
+        },
+        {
+            "pid": 1712,
+            "name": "svchost.exe",
+            "username": null
+        },
+        {
+            "pid": 1840,
+            "name": "svchost.exe",
+            "username": null
+        },
+        {
+            "pid": 1864,
+            "name": "NVDisplay.Container.exe",
+            "username": null
+        },
+        {
+            "pid": 1880,
+            "name": "msedge.exe",
+            "username": "DESKTOP-31G2SEE\\B-K-H"
+        },
+        {
+            "pid": 1884,
+            "name": "WUDFHost.exe",
+            "username": null
+        },
+        {
+            "pid": 1996,
+            "name": "python.exe",
+            "username": "DESKTOP-31G2SEE\\B-K-H"
+        },
+        {
+            "pid": 2028,
+            "name": "svchost.exe",
+            "username": null
+        },
+        {
+            "pid": 2052,
+            "name": "svchost.exe",
+            "username": null
+        },
+        {
+            "pid": 2104,
+            "name": "Code.exe",
+            "username": "DESKTOP-31G2SEE\\B-K-H"
+        },
+        {
+            "pid": 2116,
+            "name": "svchost.exe",
+            "username": null
+        },
+        {
+            "pid": 2124,
+            "name": "MemCompression",
+            "username": null
+        },
+        {
+            "pid": 2220,
+            "name": "RuntimeBroker.exe",
+            "username": "DESKTOP-31G2SEE\\B-K-H"
+        },
+        {
+            "pid": 2224,
+            "name": "svchost.exe",
+            "username": null
+        },
+        {
+            "pid": 2236,
+            "name": "svchost.exe",
+            "username": null
+        },
+        {
+            "pid": 2264,
+            "name": "svchost.exe",
+            "username": null
+        },
+        {
+            "pid": 2296,
+            "name": "dllhost.exe",
+            "username": "DESKTOP-31G2SEE\\B-K-H"
+        },
+        {
+            "pid": 2404,
+            "name": "svchost.exe",
+            "username": null
+        },
+        {
+            "pid": 2464,
+            "name": "svchost.exe",
+            "username": null
+        },
+        {
+            "pid": 2496,
+            "name": "svchost.exe",
+            "username": null
+        },
+        {
+            "pid": 2568,
+            "name": "svchost.exe",
+            "username": null
+        },
+        {
+            "pid": 2592,
+            "name": "svchost.exe",
+            "username": null
+        },
+        {
+            "pid": 2696,
+            "name": "svchost.exe",
+            "username": null
+        },
+        {
+            "pid": 2800,
+            "name": "svchost.exe",
+            "username": null
+        },
+        {
+            "pid": 2812,
+            "name": "NVDisplay.Container.exe",
+            "username": null
+        },
+        {
+            "pid": 2824,
+            "name": "svchost.exe",
+            "username": null
+        },
+        {
+            "pid": 2840,
+            "name": "spoolsv.exe",
+            "username": null
+        },
+        {
+            "pid": 2864,
+            "name": "svchost.exe",
+            "username": null
+        },
+        {
+            "pid": 2920,
+            "name": "Code.exe",
+            "username": "DESKTOP-31G2SEE\\B-K-H"
+        },
+        {
+            "pid": 3032,
+            "name": "svchost.exe",
+            "username": null
+        },
+        {
+            "pid": 3084,
+            "name": "svchost.exe",
+            "username": null
+        },
+        {
+            "pid": 3132,
+            "name": "svchost.exe",
+            "username": null
+        },
+        {
+            "pid": 3200,
+            "name": "conhost.exe",
+            "username": "DESKTOP-31G2SEE\\B-K-H"
+        },
+        {
+            "pid": 3212,
+            "name": "brave.exe",
+            "username": "DESKTOP-31G2SEE\\B-K-H"
+        },
+        {
+            "pid": 3292,
+            "name": "svchost.exe",
+            "username": null
+        },
+        {
+            "pid": 3300,
+            "name": "armsvc.exe",
+            "username": null
+        },
+        {
+            "pid": 3320,
+            "name": "OfficeClickToRun.exe",
+            "username": null
+        },
+        {
+            "pid": 3328,
+            "name": "svchost.exe",
+            "username": null
+        },
+        {
+            "pid": 3352,
+            "name": "svchost.exe",
+            "username": null
+        },
+        {
+            "pid": 3360,
+            "name": "svchost.exe",
+            "username": null
+        },
+        {
+            "pid": 3448,
+            "name": "WsNativePushService.exe",
+            "username": null
+        },
+        {
+            "pid": 3464,
+            "name": "svchost.exe",
+            "username": null
+        },
+        {
+            "pid": 3484,
+            "name": "MpDefenderCoreService.exe",
+            "username": null
+        },
+        {
+            "pid": 3504,
+            "name": "svchost.exe",
+            "username": null
+        },
+        {
+            "pid": 3544,
+            "name": "svchost.exe",
+            "username": null
+        },
+        {
+            "pid": 3556,
+            "name": "svchost.exe",
+            "username": null
+        },
+        {
+            "pid": 3572,
+            "name": "svchost.exe",
+            "username": null
+        },
+        {
+            "pid": 3640,
+            "name": "MsMpEng.exe",
+            "username": null
+        },
+        {
+            "pid": 3796,
+            "name": "svchost.exe",
+            "username": null
+        },
+        {
+            "pid": 3988,
+            "name": "svchost.exe",
+            "username": "DESKTOP-31G2SEE\\B-K-H"
+        },
+        {
+            "pid": 4052,
+            "name": "msedgewebview2.exe",
+            "username": "DESKTOP-31G2SEE\\B-K-H"
+        },
+        {
+            "pid": 4156,
+            "name": "svchost.exe",
+            "username": null
+        },
+        {
+            "pid": 4288,
+            "name": "WsToastNotification.exe",
+            "username": "DESKTOP-31G2SEE\\B-K-H"
+        },
+        {
+            "pid": 4348,
+            "name": "svchost.exe",
+            "username": null
+        },
+        {
+            "pid": 4480,
+            "name": "msedge.exe",
+            "username": "DESKTOP-31G2SEE\\B-K-H"
+        },
+        {
+            "pid": 4508,
+            "name": "brave.exe",
+            "username": "DESKTOP-31G2SEE\\B-K-H"
+        },
+        {
+            "pid": 4668,
+            "name": "svchost.exe",
+            "username": null
+        },
+        {
+            "pid": 4860,
+            "name": "svchost.exe",
+            "username": "DESKTOP-31G2SEE\\B-K-H"
+        },
+        {
+            "pid": 4956,
+            "name": "sihost.exe",
+            "username": "DESKTOP-31G2SEE\\B-K-H"
+        },
+        {
+            "pid": 5200,
+            "name": "svchost.exe",
+            "username": "DESKTOP-31G2SEE\\B-K-H"
+        },
+        {
+            "pid": 5208,
+            "name": "svchost.exe",
+            "username": null
+        },
+        {
+            "pid": 5320,
+            "name": "svchost.exe",
+            "username": "DESKTOP-31G2SEE\\B-K-H"
+        },
+        {
+            "pid": 5464,
+            "name": "taskhostw.exe",
+            "username": "DESKTOP-31G2SEE\\B-K-H"
+        },
+        {
+            "pid": 5532,
+            "name": "OpenConsole.exe",
+            "username": "DESKTOP-31G2SEE\\B-K-H"
+        },
+        {
+            "pid": 5592,
+            "name": "msedgewebview2.exe",
+            "username": "DESKTOP-31G2SEE\\B-K-H"
+        },
+        {
+            "pid": 5608,
+            "name": "svchost.exe",
+            "username": null
+        },
+        {
+            "pid": 5732,
+            "name": "explorer.exe",
+            "username": "DESKTOP-31G2SEE\\B-K-H"
+        },
+        {
+            "pid": 5800,
+            "name": "pet.exe",
+            "username": "DESKTOP-31G2SEE\\B-K-H"
+        },
+        {
+            "pid": 5828,
+            "name": "DataExchangeHost.exe",
+            "username": "DESKTOP-31G2SEE\\B-K-H"
+        },
+        {
+            "pid": 5908,
+            "name": "svchost.exe",
+            "username": null
+        },
+        {
+            "pid": 5956,
+            "name": "brave.exe",
+            "username": "DESKTOP-31G2SEE\\B-K-H"
+        },
+        {
+            "pid": 5964,
+            "name": "svchost.exe",
+            "username": null
+        },
+        {
+            "pid": 6032,
+            "name": "AggregatorHost.exe",
+            "username": null
+        },
+        {
+            "pid": 6116,
+            "name": "svchost.exe",
+            "username": null
+        },
+        {
+            "pid": 6132,
+            "name": "powershell.exe",
+            "username": "DESKTOP-31G2SEE\\B-K-H"
+        },
+        {
+            "pid": 6184,
+            "name": "svchost.exe",
+            "username": null
+        },
+        {
+            "pid": 6252,
+            "name": "svchost.exe",
+            "username": "DESKTOP-31G2SEE\\B-K-H"
+        },
+        {
+            "pid": 6280,
+            "name": "RuntimeBroker.exe",
+            "username": "DESKTOP-31G2SEE\\B-K-H"
+        },
+        {
+            "pid": 6312,
+            "name": "taskhostw.exe",
+            "username": "DESKTOP-31G2SEE\\B-K-H"
+        },
+        {
+            "pid": 6408,
+            "name": "msedge.exe",
+            "username": "DESKTOP-31G2SEE\\B-K-H"
+        },
+        {
+            "pid": 6444,
+            "name": "CrossDeviceResume.exe",
+            "username": "DESKTOP-31G2SEE\\B-K-H"
+        },
+        {
+            "pid": 6476,
+            "name": "msedge.exe",
+            "username": "DESKTOP-31G2SEE\\B-K-H"
+        },
+        {
+            "pid": 6564,
+            "name": "svchost.exe",
+            "username": "DESKTOP-31G2SEE\\B-K-H"
+        },
+        {
+            "pid": 6624,
+            "name": "Code.exe",
+            "username": "DESKTOP-31G2SEE\\B-K-H"
+        },
+        {
+            "pid": 6648,
+            "name": "brave.exe",
+            "username": "DESKTOP-31G2SEE\\B-K-H"
+        },
+        {
+            "pid": 6660,
+            "name": "svchost.exe",
+            "username": null
+        },
+        {
+            "pid": 6872,
+            "name": "TextInputHost.exe",
+            "username": "DESKTOP-31G2SEE\\B-K-H"
+        },
+        {
+            "pid": 6912,
+            "name": "StartMenuExperienceHost.exe",
+            "username": "DESKTOP-31G2SEE\\B-K-H"
+        },
+        {
+            "pid": 6996,
+            "name": "SearchHost.exe",
+            "username": "DESKTOP-31G2SEE\\B-K-H"
+        },
+        {
+            "pid": 7100,
+            "name": "OpenConsole.exe",
+            "username": "DESKTOP-31G2SEE\\B-K-H"
+        },
+        {
+            "pid": 7160,
+            "name": "svchost.exe",
+            "username": null
+        },
+        {
+            "pid": 7184,
+            "name": "WidgetBoard.exe",
+            "username": "DESKTOP-31G2SEE\\B-K-H"
+        },
+        {
+            "pid": 7256,
+            "name": "msedgewebview2.exe",
+            "username": "DESKTOP-31G2SEE\\B-K-H"
+        },
+        {
+            "pid": 7632,
+            "name": "brave.exe",
+            "username": "DESKTOP-31G2SEE\\B-K-H"
+        },
+        {
+            "pid": 7800,
+            "name": "svchost.exe",
+            "username": null
+        },
+        {
+            "pid": 7808,
+            "name": "msedgewebview2.exe",
+            "username": "DESKTOP-31G2SEE\\B-K-H"
+        },
+        {
+            "pid": 7844,
+            "name": "Code.exe",
+            "username": "DESKTOP-31G2SEE\\B-K-H"
+        },
+        {
+            "pid": 7856,
+            "name": "svchost.exe",
+            "username": null
+        },
+        {
+            "pid": 7908,
+            "name": "brave.exe",
+            "username": "DESKTOP-31G2SEE\\B-K-H"
+        },
+        {
+            "pid": 8080,
+            "name": "msedgewebview2.exe",
+            "username": "DESKTOP-31G2SEE\\B-K-H"
+        },
+        {
+            "pid": 8116,
+            "name": "svchost.exe",
+            "username": null
+        },
+        {
+            "pid": 8160,
+            "name": "dasHost.exe",
+            "username": null
+        },
+        {
+            "pid": 8304,
+            "name": "Code.exe",
+            "username": "DESKTOP-31G2SEE\\B-K-H"
+        },
+        {
+            "pid": 8344,
+            "name": "ApplicationFrameHost.exe",
+            "username": "DESKTOP-31G2SEE\\B-K-H"
+        },
+        {
+            "pid": 8348,
+            "name": "XboxPcAppFT.exe",
+            "username": "DESKTOP-31G2SEE\\B-K-H"
+        },
+        {
+            "pid": 8568,
+            "name": "svchost.exe",
+            "username": "DESKTOP-31G2SEE\\B-K-H"
+        },
+        {
+            "pid": 8652,
+            "name": "msedge.exe",
+            "username": "DESKTOP-31G2SEE\\B-K-H"
+        },
+        {
+            "pid": 8684,
+            "name": "ctfmon.exe",
+            "username": "DESKTOP-31G2SEE\\B-K-H"
+        },
+        {
+            "pid": 9020,
+            "name": "svchost.exe",
+            "username": null
+        },
+        {
+            "pid": 9200,
+            "name": "svchost.exe",
+            "username": "DESKTOP-31G2SEE\\B-K-H"
+        },
+        {
+            "pid": 9544,
+            "name": "elevation_service.exe",
+            "username": null
+        },
+        {
+            "pid": 9548,
+            "name": "svchost.exe",
+            "username": null
+        },
+        {
+            "pid": 9572,
+            "name": "Code.exe",
+            "username": "DESKTOP-31G2SEE\\B-K-H"
+        },
+        {
+            "pid": 9624,
+            "name": "SecurityHealthSystray.exe",
+            "username": "DESKTOP-31G2SEE\\B-K-H"
+        },
+        {
+            "pid": 9660,
+            "name": "svchost.exe",
+            "username": null
+        },
+        {
+            "pid": 9664,
+            "name": "SecurityHealthService.exe",
+            "username": null
+        },
+        {
+            "pid": 9692,
+            "name": "Code.exe",
+            "username": "DESKTOP-31G2SEE\\B-K-H"
+        },
+        {
+            "pid": 9740,
+            "name": "svchost.exe",
+            "username": null
+        },
+        {
+            "pid": 9788,
+            "name": "svchost.exe",
+            "username": null
+        },
+        {
+            "pid": 9940,
+            "name": "msedge.exe",
+            "username": "DESKTOP-31G2SEE\\B-K-H"
+        },
+        {
+            "pid": 9968,
+            "name": "svchost.exe",
+            "username": null
+        },
+        {
+            "pid": 10024,
+            "name": "AdobeCollabSync.exe",
+            "username": "DESKTOP-31G2SEE\\B-K-H"
+        },
+        {
+            "pid": 10068,
+            "name": "AdobeCollabSync.exe",
+            "username": "DESKTOP-31G2SEE\\B-K-H"
+        },
+        {
+            "pid": 10208,
+            "name": "conhost.exe",
+            "username": "DESKTOP-31G2SEE\\B-K-H"
+        },
+        {
+            "pid": 10376,
+            "name": "ShellExperienceHost.exe",
+            "username": "DESKTOP-31G2SEE\\B-K-H"
+        },
+        {
+            "pid": 10520,
+            "name": "Code.exe",
+            "username": "DESKTOP-31G2SEE\\B-K-H"
+        },
+        {
+            "pid": 10568,
+            "name": "Code.exe",
+            "username": "DESKTOP-31G2SEE\\B-K-H"
+        },
+        {
+            "pid": 10600,
+            "name": "brave.exe",
+            "username": "DESKTOP-31G2SEE\\B-K-H"
+        },
+        {
+            "pid": 10684,
+            "name": "pythonw.exe",
+            "username": "DESKTOP-31G2SEE\\B-K-H"
+        },
+        {
+            "pid": 10712,
+            "name": "svchost.exe",
+            "username": null
+        },
+        {
+            "pid": 11228,
+            "name": "OpenConsole.exe",
+            "username": "DESKTOP-31G2SEE\\B-K-H"
+        },
+        {
+            "pid": 11240,
+            "name": "msedge.exe",
+            "username": "DESKTOP-31G2SEE\\B-K-H"
+        },
+        {
+            "pid": 11320,
+            "name": "brave.exe",
+            "username": "DESKTOP-31G2SEE\\B-K-H"
+        },
+        {
+            "pid": 11400,
+            "name": "SystemSettings.exe",
+            "username": "DESKTOP-31G2SEE\\B-K-H"
+        },
+        {
+            "pid": 11408,
+            "name": "OpenConsole.exe",
+            "username": "DESKTOP-31G2SEE\\B-K-H"
+        },
+        {
+            "pid": 11420,
+            "name": "powershell.exe",
+            "username": "DESKTOP-31G2SEE\\B-K-H"
+        },
+        {
+            "pid": 11540,
+            "name": "Code.exe",
+            "username": "DESKTOP-31G2SEE\\B-K-H"
+        },
+        {
+            "pid": 11632,
+            "name": "WmiPrvSE.exe",
+            "username": null
+        },
+        {
+            "pid": 11636,
+            "name": "svchost.exe",
+            "username": null
+        },
+        {
+            "pid": 11668,
+            "name": "brave.exe",
+            "username": "DESKTOP-31G2SEE\\B-K-H"
+        },
+        {
+            "pid": 11812,
+            "name": "RuntimeBroker.exe",
+            "username": "DESKTOP-31G2SEE\\B-K-H"
+        },
+        {
+            "pid": 11856,
+            "name": "pythonw.exe",
+            "username": "DESKTOP-31G2SEE\\B-K-H"
+        },
+        {
+            "pid": 11960,
+            "name": "brave.exe",
+            "username": "DESKTOP-31G2SEE\\B-K-H"
+        },
+        {
+            "pid": 12024,
+            "name": "WidgetService.exe",
+            "username": "DESKTOP-31G2SEE\\B-K-H"
+        },
+        {
+            "pid": 12120,
+            "name": "MicrosoftStartFeedProvider.exe",
+            "username": "DESKTOP-31G2SEE\\B-K-H"
+        },
+        {
+            "pid": 12248,
+            "name": "brave.exe",
+            "username": "DESKTOP-31G2SEE\\B-K-H"
+        },
+        {
+            "pid": 12256,
+            "name": "svchost.exe",
+            "username": null
+        },
+        {
+            "pid": 12280,
+            "name": "svchost.exe",
+            "username": null
+        },
+        {
+            "pid": 12304,
+            "name": "Code.exe",
+            "username": "DESKTOP-31G2SEE\\B-K-H"
+        },
+        {
+            "pid": 12308,
+            "name": "svchost.exe",
+            "username": null
+        },
+        {
+            "pid": 12572,
+            "name": "svchost.exe",
+            "username": null
+        },
+        {
+            "pid": 12656,
+            "name": "ShellHost.exe",
+            "username": "DESKTOP-31G2SEE\\B-K-H"
+        },
+        {
+            "pid": 12812,
+            "name": "brave.exe",
+            "username": "DESKTOP-31G2SEE\\B-K-H"
+        },
+        {
+            "pid": 12820,
+            "name": "Code.exe",
+            "username": "DESKTOP-31G2SEE\\B-K-H"
+        },
+        {
+            "pid": 12836,
+            "name": "audiodg.exe",
+            "username": null
+        },
+        {
+            "pid": 13028,
+            "name": "Code.exe",
+            "username": "DESKTOP-31G2SEE\\B-K-H"
+        },
+        {
+            "pid": 13320,
+            "name": "conhost.exe",
+            "username": "DESKTOP-31G2SEE\\B-K-H"
+        },
+        {
+            "pid": 13376,
+            "name": "svchost.exe",
+            "username": null
+        },
+        {
+            "pid": 13504,
+            "name": "brave.exe",
+            "username": "DESKTOP-31G2SEE\\B-K-H"
+        },
+        {
+            "pid": 13704,
+            "name": "ShellHost.exe",
+            "username": "DESKTOP-31G2SEE\\B-K-H"
+        },
+        {
+            "pid": 13792,
+            "name": "brave.exe",
+            "username": "DESKTOP-31G2SEE\\B-K-H"
+        },
+        {
+            "pid": 14100,
+            "name": "powershell.exe",
+            "username": "DESKTOP-31G2SEE\\B-K-H"
+        },
+        {
+            "pid": 14176,
+            "name": "smartscreen.exe",
+            "username": "DESKTOP-31G2SEE\\B-K-H"
+        },
+        {
+            "pid": 14256,
+            "name": "Code.exe",
+            "username": "DESKTOP-31G2SEE\\B-K-H"
+        },
+        {
+            "pid": 14304,
+            "name": "Code.exe",
+            "username": "DESKTOP-31G2SEE\\B-K-H"
+        }
+    ],
+    "active_connections": [
+        {
+            "laddr": "127.0.0.1:59645",
+            "raddr": "127.0.0.1:59646",
+            "pid": 1996
+        },
+        {
+            "laddr": "192.168.1.20:53650",
+            "raddr": "185.199.110.133:443",
+            "pid": 10600
+        },
+        {
+            "laddr": "192.168.1.20:50351",
+            "raddr": "172.64.148.235:443",
+            "pid": 10600
+        },
+        {
+            "laddr": "192.168.1.20:61189",
+            "raddr": "150.171.110.117:443",
+            "pid": 2104
+        },
+        {
+            "laddr": "192.168.1.20:56809",
+            "raddr": "20.42.73.31:443",
+            "pid": 2104
+        },
+        {
+            "laddr": "192.168.1.20:62619",
+            "raddr": "140.82.113.26:443",
+            "pid": 10600
+        },
+        {
+            "laddr": "192.168.1.20:58192",
+            "raddr": "98.66.133.185:443",
+            "pid": 3556
+        },
+        {
+            "laddr": "192.168.1.20:62472",
+            "raddr": "172.64.155.209:443",
+            "pid": 10600
+        },
+        {
+            "laddr": "127.0.0.1:59646",
+            "raddr": "127.0.0.1:59645",
+            "pid": 1996
+        }
+    ]
+}
